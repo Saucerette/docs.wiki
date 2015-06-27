@@ -2,12 +2,17 @@ Initial structure is for events published into a rabbitmq instance to be stored 
 
 Event format
 
-{ 
-  "name" : "thing.created"
-  "timestamp": "unix timestamp when it happened"
-  "data" : {
-    "id" : "entity id",
-    "field-1":"a",
-    "field-2":"b"
-  }
-}
+    { 
+      "name" : "namespace.thing.created"
+      "timestamp": "unix timestamp when it happened",
+      "content-type": "vnd.name.event-v1+json"
+      "data" : {
+        "id" : "entity id",
+        "field-1":"a",
+        "field-2":"b"
+       }
+    }
+
+**name** needs to be unique in the system
+**content-type** indicates both version of the data and its type
+**timestamp** allows for events to be delivered in any order
