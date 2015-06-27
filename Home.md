@@ -14,5 +14,7 @@ Event format
     }
 
 **name** needs to be unique in the system
+
 **content-type** indicates both version of the data and its type
+
 **timestamp** allows for events to be delivered in any order
