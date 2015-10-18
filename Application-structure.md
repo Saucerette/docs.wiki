@@ -9,6 +9,6 @@ This structure isolates the contact service from the source of the events. It ju
 
 Use this glue script to do this
 
-    GET http://eventstore/events?id=my-id | POST http://contact/contact/my-id
+    GET http://eventstore/events?id=my-id > POST http://contact/contact/my-id
 
 Add a render service instance to the mix to render json into HTML for example
